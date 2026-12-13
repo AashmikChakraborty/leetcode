@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/AashmikChakraborty/leetcode/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/AashmikChakraborty/leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/AashmikChakraborty/leetcode/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/AashmikChakraborty/leetcode/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/AashmikChakraborty/leetcode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/AashmikChakraborty/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/AashmikChakraborty/leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/AashmikChakraborty/leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AashmikChakraborty/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/AashmikChakraborty/leetcode/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/AashmikChakraborty/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AashmikChakraborty/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/AashmikChakraborty/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
