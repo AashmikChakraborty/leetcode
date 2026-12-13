@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/AashmikChakraborty/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/AashmikChakraborty/leetcode/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/AashmikChakraborty/leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/AashmikChakraborty/leetcode/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AashmikChakraborty/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/AashmikChakraborty/leetcode/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/AashmikChakraborty/leetcode/tree/master/0415-add-strings) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/AashmikChakraborty/leetcode/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/AashmikChakraborty/leetcode/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/AashmikChakraborty/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0402-remove-k-digits](https://github.com/AashmikChakraborty/leetcode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/AashmikChakraborty/leetcode/tree/master/0409-longest-palindrome) |
 ## Enumeration
 |  |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/AashmikChakraborty/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/AashmikChakraborty/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/AashmikChakraborty/leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/AashmikChakraborty/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/AashmikChakraborty/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AashmikChakraborty/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/AashmikChakraborty/leetcode/tree/master/0735-asteroid-collision) |
@@ -728,6 +731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/AashmikChakraborty/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0402-remove-k-digits](https://github.com/AashmikChakraborty/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/AashmikChakraborty/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AashmikChakraborty/leetcode/tree/master/0503-next-greater-element-ii) |
 ## Heap (Priority Queue)
