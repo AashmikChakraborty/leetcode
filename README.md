@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/AashmikChakraborty/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/AashmikChakraborty/leetcode/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/AashmikChakraborty/leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/AashmikChakraborty/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/AashmikChakraborty/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/AashmikChakraborty/leetcode/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/AashmikChakraborty/leetcode/tree/master/0735-asteroid-collision) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/AashmikChakraborty/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/AashmikChakraborty/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AashmikChakraborty/leetcode/tree/master/0503-next-greater-element-ii) |
+| [0682-baseball-game](https://github.com/AashmikChakraborty/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/AashmikChakraborty/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/AashmikChakraborty/leetcode/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/AashmikChakraborty/leetcode/tree/master/0856-score-of-parentheses) |
@@ -455,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/AashmikChakraborty/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/AashmikChakraborty/leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/AashmikChakraborty/leetcode/tree/master/0415-add-strings) |
+| [0682-baseball-game](https://github.com/AashmikChakraborty/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/AashmikChakraborty/leetcode/tree/master/0735-asteroid-collision) |
 | [1920-build-array-from-permutation](https://github.com/AashmikChakraborty/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/AashmikChakraborty/leetcode/tree/master/1929-concatenation-of-array) |
