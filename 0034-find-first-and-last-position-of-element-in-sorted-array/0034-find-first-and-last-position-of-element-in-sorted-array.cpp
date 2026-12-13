@@ -5,7 +5,6 @@ public:
 
         int first = -1, last = -1;
 
-        // Find first occurrence
         int left = 0, right = n - 1;
 
         while (left <= right) {
@@ -23,7 +22,7 @@ public:
             }
         }
 
-        // Find last occurrence
+        
         left = 0;
         right = n - 1;
 
