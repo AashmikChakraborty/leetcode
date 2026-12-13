@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/AashmikChakraborty/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AashmikChakraborty/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/AashmikChakraborty/leetcode/tree/master/0415-add-strings) |
+| [0779-k-th-symbol-in-grammar](https://github.com/AashmikChakraborty/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [0989-add-to-array-form-of-integer](https://github.com/AashmikChakraborty/leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AashmikChakraborty/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/AashmikChakraborty/leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/AashmikChakraborty/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/AashmikChakraborty/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/AashmikChakraborty/leetcode/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/AashmikChakraborty/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Array
 |  |
 | ------- |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/AashmikChakraborty/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/AashmikChakraborty/leetcode/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AashmikChakraborty/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0779-k-th-symbol-in-grammar](https://github.com/AashmikChakraborty/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1486-xor-operation-in-an-array](https://github.com/AashmikChakraborty/leetcode/tree/master/1486-xor-operation-in-an-array) |
 ## Binary Search
 |  |
