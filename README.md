@@ -420,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0538-convert-bst-to-greater-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0572-subtree-of-another-tree) |
+| [0617-merge-two-binary-trees](https://github.com/AashmikChakraborty/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0965-univalued-binary-tree) |
 ## Matrix
 |  |
@@ -444,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/AashmikChakraborty/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/AashmikChakraborty/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/AashmikChakraborty/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0617-merge-two-binary-trees](https://github.com/AashmikChakraborty/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0965-univalued-binary-tree) |
 ## Knapsack Problem
 |  |
@@ -530,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0538-convert-bst-to-greater-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0572-subtree-of-another-tree) |
+| [0617-merge-two-binary-trees](https://github.com/AashmikChakraborty/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AashmikChakraborty/leetcode/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0965-univalued-binary-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
@@ -564,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0538-convert-bst-to-greater-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0572-subtree-of-another-tree) |
+| [0617-merge-two-binary-trees](https://github.com/AashmikChakraborty/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AashmikChakraborty/leetcode/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0965-univalued-binary-tree](https://github.com/AashmikChakraborty/leetcode/tree/master/0965-univalued-binary-tree) |
 ## Binary Search Tree
